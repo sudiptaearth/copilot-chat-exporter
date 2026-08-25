@@ -10,7 +10,7 @@
     </ul>
     <p>Configurable via <b>Settings &rarr; Sage</b> (default export folder, content toggles). Learning scope, mode, and model are chosen in the "Analyse Copilot Sessions" dialog and remembered as defaults for next time. Requires the <code>copilot</code> CLI on <code>PATH</code> (or <code>SAGE_CLI_PATH</code>) and an active GitHub Copilot subscription for the learning feature.</p>
     ]]></description>
-    <version>0.1.2</version>
+    <version>0.1.4</version>
     <idea-version since-build="242.0"/>
     
     <depends>com.intellij.modules.platform</depends>

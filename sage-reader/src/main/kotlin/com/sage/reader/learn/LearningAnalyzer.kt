@@ -289,9 +289,9 @@ class LearningAnalyzer @JvmOverloads constructor(
     companion object {
         /** Formats e.g. `ZonedDateTime` 2026-08-08 18:40 as `"6:40 PM, 8th Aug, 2026"`. */
         internal fun formatTimestamp(dateTime: ZonedDateTime): String {
-            val time = dateTime.format(DateTimeFormatter.ofPattern("h:mm a"))
+            val time = dateTime.format(DateTimeFormatter.ofPattern("h:mm a", java.util.Locale.ENGLISH))
             val day = dateTime.dayOfMonth
-            val month = dateTime.format(DateTimeFormatter.ofPattern("MMM"))
+            val month = dateTime.format(DateTimeFormatter.ofPattern("MMM", java.util.Locale.ENGLISH))
             return "$time, $day${ordinalSuffix(day)} $month, ${dateTime.year}"
         }
 
